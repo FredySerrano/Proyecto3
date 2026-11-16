@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechMarket UTS | Acceso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="auth-bg d-flex align-items-center min-vh-100 py-4">
+  <main class="container" style="max-width: 460px;">
+    <div class="text-center text-white mb-4">
+      <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Logo TechMarket UTS">
+        <rect width="64" height="64" rx="14" fill="#8cc63f"/>
+        <path d="M16 22h32l-3 22a4 4 0 0 1-4 3.5H23a4 4 0 0 1-4-3.5L16 22z" fill="#0f3d2e"/>
+        <path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#0f3d2e" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <h1 class="h3 mt-3 mb-1 brand-name">TechMarket UTS</h1>
+      <p class="mb-0" style="color:#b9cfc4;">Catálogo de tecnología para estudiantes</p>
+    </div>
+
+    <div class="card auth-card shadow">
+      <ul class="nav nav-tabs nav-fill" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-login" data-bs-toggle="tab" data-bs-target="#pane-login" type="button" role="tab">Iniciar sesión</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-registro" data-bs-toggle="tab" data-bs-target="#pane-registro" type="button" role="tab">Crear cuenta</button>
+        </li>
+      </ul>
+
+      <div class="card-body p-4">
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="pane-login" role="tabpanel">
+            <form id="formLogin">
+              <div class="mb-3">
+                <label for="loginUsuario" class="form-label">Usuario</label>
+                <input type="text" class="form-control" id="loginUsuario" required autocomplete="username">
+              </div>
+              <div class="mb-3">
+                <label for="loginPassword" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="loginPassword" required autocomplete="current-password">
+              </div>
+              <button class="btn btn-lima w-100" type="submit">Entrar</button>
+            </form>
+          </div>
+
+          <div class="tab-pane fade" id="pane-registro" role="tabpanel">
+            <form id="formRegistro">
+              <div class="mb-3">
+                <label for="regNombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="regNombre" required>
+              </div>
+              <div class="mb-3">
+                <label for="regUsuario" class="form-label">Usuario</label>
+                <input type="text" class="form-control" id="regUsuario" required minlength="3" autocomplete="username">
+              </div>
+              <div class="mb-3">
+                <label for="regEmail" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="regEmail" required>
+              </div>
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="regPassword" class="form-label">Contraseña</label>
+                  <input type="password" class="form-control" id="regPassword" required minlength="6" autocomplete="new-password">
+                </div>
+                <div class="col-sm-6">
+                  <label for="regConfirm" class="form-label">Repetir contraseña</label>
+                  <input type="password" class="form-control" id="regConfirm" required minlength="6" autocomplete="new-password">
+                </div>
+              </div>
+              <button class="btn btn-lima w-100" type="submit">Crear cuenta</button>
+            </form>
+          </div>
+        </div>
+        <div id="alerta" aria-live="polite"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

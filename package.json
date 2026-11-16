@@ -1,0 +1,12 @@
+{
+  "name": "techmarket-uts",
+  "version": "1.0.0",
+  "description": "Proyecto Corte 3 - Programación Web - UTS. Catálogo con login, roles, CRUD y consumo de APIs REST.",
+  "scripts": {
+    "start": "json-server --watch db.json --static ./public --port 3000"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  },
+  "license": "MIT"
+}

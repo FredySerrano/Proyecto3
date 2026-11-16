@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Administrador",
+      "usuario": "admin",
+      "email": "admin@techmarket.com",
+      "password": "admin123",
+      "rol": "admin",
+      "creado": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Usuario Global",
+      "usuario": "usuario",
+      "email": "usuario@techmarket.com",
+      "password": "user123",
+      "rol": "usuario",
+      "creado": "2026-11-01T08:05:00.000Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "nombre": "Portátil Lenovo IdeaPad 15",
+      "categoria": "Computadores",
+      "precio": 2399001,
+      "stock": 8,
+      "descripcion": "Ryzen 5, 16 GB RAM, SSD 512 GB, pantalla 15.6 pulgadas."
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse inalámbrico Logitech M170",
+      "categoria": "Periféricos",
+      "precio": 45000,
+      "stock": 40,
+      "descripcion": "Mouse inalámbrico de 2.4 GHz con receptor USB."
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado mecánico Redragon Kumara",
+      "categoria": "Periféricos",
+      "precio": 189000,
+      "stock": 15,
+      "descripcion": "Teclado mecánico compacto, switches rojos, retroiluminado."
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor LG 24 pulgadas Full HD",
+      "categoria": "Monitores",
+      "precio": 549000,
+      "stock": 12,
+      "descripcion": "Panel IPS, 75 Hz, entradas HDMI y VGA."
+    },
+    {
+      "id": 5,
+      "nombre": "Disco SSD Kingston 480 GB",
+      "categoria": "Almacenamiento",
+      "precio": 169000,
+      "stock": 25,
+      "descripcion": "SSD SATA de 2.5 pulgadas, lectura hasta 500 MB/s."
+    },
+    {
+      "id": 6,
+      "nombre": "Audífonos Sony WH-CH520",
+      "categoria": "Audio",
+      "precio": 239000,
+      "stock": 18,
+      "descripcion": "Audífonos Bluetooth con hasta 50 horas de batería."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+:root {
+  --verde-profundo: #0f3d2e;
+  --lima: #8cc63f;
+  --papel: #f5f7f2;
+  --tinta: #1b2a25;
+  --ambar: #f2b33d;
+}
+
+body {
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--papel);
+  color: var(--tinta);
+}
+
+h1, h2, h3, h4, .brand-name {
+  font-family: "Sora", "Manrope", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Botones y enfoque ---------- */
+.btn-lima {
+  background: var(--lima);
+  border-color: var(--lima);
+  color: var(--verde-profundo);
+  font-weight: 700;
+}
+.btn-lima:hover, .btn-lima:focus {
+  background: #7cb232;
+  border-color: #7cb232;
+  color: var(--verde-profundo);
+}
+:focus-visible {
+  outline: 3px solid var(--ambar);
+  outline-offset: 2px;
+}
+
+/* ---------- Pantalla de acceso ---------- */
+.auth-bg {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(140, 198, 63, 0.25), transparent 45%),
+    var(--verde-profundo);
+}
+.auth-card {
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.auth-card .nav-link {
+  color: var(--tinta);
+  font-weight: 600;
+  border-radius: 0;
+  padding: 0.9rem;
+}
+.auth-card .nav-link.active {
+  color: var(--verde-profundo);
+  border-bottom: 3px solid var(--lima);
+}
+
+/* ---------- Encabezado de la aplicación ---------- */
+.app-header {
+  background: var(--verde-profundo);
+  color: #fff;
+}
+.app-header .brand-name { font-size: 1.35rem; font-weight: 700; }
+.app-header .brand-sub { color: #b9cfc4; font-size: 0.8rem; }
+.user-chip {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+.clock-time {
+  font-family: "Sora", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--lima);
+  line-height: 1;
+}
+.clock-date { font-size: 0.78rem; color: #b9cfc4; text-transform: capitalize; }
+
+/* ---------- Menú ---------- */
+.menu-bar {
+  background: #fff;
+  border-bottom: 1px solid #dfe6dc;
+}
+#menu .nav-link {
+  color: var(--tinta);
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  border-bottom: 3px solid transparent;
+}
+#menu .nav-link:hover { color: var(--verde-profundo); background: #eef4e6; }
+#menu .nav-link.active {
+  color: var(--verde-profundo);
+  border-bottom-color: var(--lima);
+}
+
+/* ---------- Contenido ---------- */
+.panel {
+  background: #fff;
+  border: 1px solid #dfe6dc;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid #dfe6dc;
+  border-left: 5px solid var(--lima);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+}
+.stat-card .stat-num {
+  font-family: "Sora", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.table > :not(caption) > * > * { vertical-align: middle; }
+pre.json-out {
+  background: #10201a;
+  color: #cfe8b5;
+  border-radius: 10px;
+  padding: 1rem;
+  max-height: 320px;
+  overflow: auto;
+  font-size: 0.82rem;
+}
+.method {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  color: #fff;
+}
+.method.GET { background: #2e8b57; }
+.method.POST { background: #2f6fb3; }
+.method.PATCH { background: #c8861a; }
+.method.DELETE { background: #b83a3a; }
+.pub-thumb { height: 140px; object-fit: contain; background: #f1f4ee; }
+
+/* ---------- Despedida ---------- */
+#farewell {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: var(--verde-profundo);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+#farewell h2 { font-size: clamp(1.8rem, 5vw, 3rem); }
+
+#toasts {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1900;
+  width: min(360px, calc(100vw - 2rem));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
